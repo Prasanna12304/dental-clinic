@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmileCare Dental Clinic</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f8fb;
+      color: #1f2937;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .hero, .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      margin-bottom: 20px;
+    }
+    h1, h2 {
+      margin-top: 0;
+      color: #0f4c81;
+    }
+    .contact-links a {
+      display: inline-block;
+      margin-right: 14px;
+      color: #0f4c81;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    form {
+      display: grid;
+      gap: 12px;
+    }
+    input, textarea, button {
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+    button {
+      background: #0f4c81;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #0c3c65;
+    }
+    .note {
+      font-size: 13px;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <h1>SmileCare Dental Clinic</h1>
+      <p>Professional dental care for your family. Book a checkup, cleanings, and emergency consultations.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact the Doctor</h2>
+      <p>Reach Dr. Ananya Sharma directly:</p>
+      <div class="contact-links">
+        <a href="tel:+15551234567">Call: +1 (555) 123-4567</a>
+        <a href="mailto:doctor@smilecareclinic.com">Email: doctor@smilecareclinic.com</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Send a Message</h2>
+      <form action="mailto:doctor@smilecareclinic.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your full name" required>
+        <input type="email" name="email" placeholder="Your email address" required>
+        <input type="tel" name="phone" placeholder="Your phone number" required>
+        <textarea name="message" placeholder="Describe your dental concern or preferred appointment time." required></textarea>
+        <button type="submit">Contact Doctor</button>
+      </form>
+      <p class="note">Submitting this form opens your email app with your message details.</p>
+    </section>
+  </div>
+</body>
+</html>
